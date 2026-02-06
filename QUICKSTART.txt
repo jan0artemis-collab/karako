@@ -1,0 +1,125 @@
+===========================================
+QUICK START - KOPASTI KARTU ANGGOTA
+===========================================
+
+LANGKAH CEPAT (5 MENIT):
+
+1. SETUP SPREADSHEET
+   - Buka: https://docs.google.com/spreadsheets/d/1Qz8V11JuwdI32oOmMxbyizRulFKKCJqB2njC0FW-xIk/edit
+   - Buat sheet "Sheet1"
+   - Baris 1 (header): id, nomor_induk, nama, jabatan, satuan_terminal, angkatan, kedisiplinan, kepemimpinan, kerajinan, public_speaking, teamwork, teknis_kopasti, pengambilan_keputusan, kreativitas, photo_url
+   - Import sample-data.csv atau ketik manual 3 anggota
+
+2. DEPLOY APPS SCRIPT
+   - Di spreadsheet: Extensions > Apps Script
+   - Paste code dari apps-script/Code.gs
+   - Deploy > New deployment > Web app
+   - Execute as: Me, Access: Anyone
+   - Copy URL yang muncul
+
+3. UPDATE FRONTEND
+   - Edit frontend/index.html
+   - Cari: const API_URL = 'YOUR_APPS_SCRIPT_URL_HERE';
+   - Ganti dengan URL dari step 2
+   - Save
+
+4. DEPLOY KE GITHUB PAGES
+   - Buat repo baru di GitHub
+   - Upload semua file dari folder frontend/
+   - Settings > Pages > Deploy from branch main
+   - Tunggu 2-3 menit
+   - Akses: https://username.github.io/repo-name/
+
+5. TEST
+   - Buka URL GitHub Pages
+   - Cek daftar anggota muncul
+   - Klik anggota → lihat kartu + QR + chart
+   - Klik baris tabel → modal detail muncul
+   - Print kartu → ukuran A6
+
+SELESAI!
+
+===========================================
+STRUKTUR FILE:
+===========================================
+
+kopasti-app/
+├── apps-script/
+│   ├── Code.gs              (API backend)
+│   ├── Helper.gs            (UUID generator + validator)
+│   └── DEPLOY.txt           (instruksi deploy detail)
+│
+├── frontend/
+│   ├── index.html           (aplikasi lengkap - single file)
+│   ├── .nojekyll            (config GitHub Pages)
+│   └── 404.html             (SPA routing)
+│
+├── sample-data.csv          (contoh data 3 anggota)
+├── sample-data.json         (contoh response API)
+├── ACCEPTANCE_TEST.txt      (checklist test)
+└── QUICKSTART.txt           (file ini)
+
+===========================================
+FITUR UTAMA:
+===========================================
+
+✓ Daftar anggota dengan search & filter
+✓ Kartu anggota bergaya TNI (hijau + emas)
+✓ QR Code untuk setiap anggota
+✓ Radar chart performa (8 kriteria)
+✓ Klik chart/tabel → detail + referensi cell
+✓ Print kartu (A6 ready)
+✓ Responsive mobile & desktop
+✓ No npm install - langsung jalan di GitHub Pages
+
+===========================================
+TEKNOLOGI:
+===========================================
+
+Backend: Google Apps Script (serverless)
+Frontend: HTML + JavaScript + CDN libraries
+  - Tailwind CSS (styling)
+  - Chart.js (radar chart)
+  - QRCode.js (generate QR)
+  - ZXing (scan QR)
+Hosting: GitHub Pages (gratis)
+Database: Google Spreadsheet
+
+===========================================
+TROUBLESHOOTING CEPAT:
+===========================================
+
+Q: API tidak bisa diakses?
+A: Pastikan Apps Script di-deploy dengan "Who has access: Anyone"
+
+Q: Data tidak muncul di frontend?
+A: Cek console browser (F12), pastikan API_URL sudah benar
+
+Q: QR Code tidak muncul?
+A: Refresh halaman, pastikan QRCode.js library loaded
+
+Q: Chart tidak tampil?
+A: Pastikan ada nilai di kolom kriteria (kedisiplinan, dll)
+
+Q: Scanner tidak jalan?
+A: Scanner butuh HTTPS (GitHub Pages sudah HTTPS), atau izinkan akses kamera
+
+Q: Print tidak sesuai ukuran?
+A: Pilih paper size A6 di print dialog, atau Custom: 105mm x 148mm
+
+===========================================
+SUPPORT:
+===========================================
+
+Untuk update spreadsheet:
+1. Edit data di Google Sheets
+2. Refresh halaman web
+3. Data otomatis update
+
+Untuk tambah kriteria baru:
+1. Tambah kolom di spreadsheet (setelah kreativitas)
+2. Update header kolom
+3. Update Code.gs: tambah ke array criteriaColumns
+4. Deploy versi baru Apps Script
+
+===========================================

@@ -1,0 +1,62 @@
+# CARA DEPLOY GOOGLE APPS SCRIPT
+
+## Langkah 1: Persiapan Spreadsheet
+1. Buka Google Spreadsheet: https://docs.google.com/spreadsheets/d/1Qz8V11JuwdI32oOmMxbyizRulFKKCJqB2njC0FW-xIk/edit
+2. Pastikan sheet bernama "Sheet1"
+3. Baris pertama HARUS berisi header berikut (persis sesuai urutan):
+   id, nomor_induk, nama, jabatan, satuan_terminal, angkatan, kedisiplinan, kepemimpinan, kerajinan, public_speaking, teamwork, teknis_kopasti, pengambilan_keputusan, kreativitas, photo_url
+
+4. Isi data contoh (minimal 3 anggota) - lihat sample-data.csv
+
+## Langkah 2: Deploy Apps Script
+1. Di Google Spreadsheet, klik Extensions > Apps Script
+2. Hapus semua code default
+3. Copy-paste seluruh isi file apps-script/Code.gs
+4. Klik Save (ikon disk)
+5. Klik Deploy > New deployment
+6. Klik ikon gear ⚙️ > pilih "Web app"
+7. Isi deskripsi: "KOPASTI API"
+8. Execute as: Me
+9. Who has access: Anyone
+10. Klik Deploy
+11. Copy URL yang muncul (format: https://script.google.com/macros/s/.../exec)
+
+## Langkah 3: Test API
+Test di browser dengan URL:
+- Semua anggota: YOUR_URL_HERE
+- Single member: YOUR_URL_HERE?id=550e8400-e29b-41d4-a716-446655440001
+- Search: YOUR_URL_HERE?q=budi
+- Filter: YOUR_URL_HERE?angkatan=2024
+
+## Langkah 4: Update Frontend
+1. Buka file frontend/index.html
+2. Cari baris: const API_URL = 'YOUR_APPS_SCRIPT_URL_HERE';
+3. Ganti dengan URL dari langkah 2
+4. Save file
+
+## Langkah 5: Deploy ke GitHub Pages
+1. Buat repository baru di GitHub
+2. Upload folder frontend/ (semua file)
+3. Ke Settings > Pages
+4. Source: Deploy from branch
+5. Branch: main, folder: / (root)
+6. Save
+7. Tunggu beberapa menit
+8. Akses di: https://username.github.io/repository-name/
+
+## Test Acceptance:
+✓ Buka homepage menampilkan daftar anggota
+✓ Search dan filter berfungsi
+✓ Klik anggota membuka kartu detail
+✓ QR code muncul di kartu
+✓ Radar chart menampilkan data
+✓ Klik baris tabel kriteria membuka modal detail
+✓ Modal menampilkan skor + referensi cell (Sheet1!J5)
+✓ Tombol "Print Kartu" menghasilkan layout A6
+✓ Update data di spreadsheet muncul setelah refresh halaman
+
+## Troubleshooting:
+- Jika API tidak bisa diakses: pastikan "Who has access" di Apps Script = "Anyone"
+- Jika CORS error: re-deploy Apps Script dengan versi baru
+- Jika data tidak muncul: cek console browser (F12) untuk error
+- Jika QR tidak muncul: pastikan library QRCode.js berhasil dimuat

@@ -1,0 +1,246 @@
+{
+  "sample_members": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "nomor_induk": "2024001",
+      "nama": "Budi Santoso",
+      "jabatan": "Komandan Regu",
+      "satuan_terminal": "Terminal A",
+      "angkatan": "2024",
+      "kedisiplinan": 85,
+      "kepemimpinan": 78,
+      "kerajinan": 90,
+      "public_speaking": 75,
+      "teamwork": 82,
+      "teknis_kopasti": 88,
+      "pengambilan_keputusan": 80,
+      "kreativitas": 85,
+      "photo_url": "https://ui-avatars.com/api/?name=Budi+Santoso&size=400&background=2d5a3d&color=fff",
+      "average_score": 83,
+      "criteria_list": [
+        {
+          "key": "kedisiplinan",
+          "label": "Kedisiplinan",
+          "value": 85,
+          "sheetRow": 2,
+          "sheetCol": "G"
+        },
+        {
+          "key": "kepemimpinan",
+          "label": "Kepemimpinan",
+          "value": 78,
+          "sheetRow": 2,
+          "sheetCol": "H"
+        },
+        {
+          "key": "kerajinan",
+          "label": "Kerajinan",
+          "value": 90,
+          "sheetRow": 2,
+          "sheetCol": "I"
+        },
+        {
+          "key": "public_speaking",
+          "label": "Public Speaking",
+          "value": 75,
+          "sheetRow": 2,
+          "sheetCol": "J"
+        },
+        {
+          "key": "teamwork",
+          "label": "Teamwork",
+          "value": 82,
+          "sheetRow": 2,
+          "sheetCol": "K"
+        },
+        {
+          "key": "teknis_kopasti",
+          "label": "Teknis Kopasti",
+          "value": 88,
+          "sheetRow": 2,
+          "sheetCol": "L"
+        },
+        {
+          "key": "pengambilan_keputusan",
+          "label": "Pengambilan Keputusan",
+          "value": 80,
+          "sheetRow": 2,
+          "sheetCol": "M"
+        },
+        {
+          "key": "kreativitas",
+          "label": "Kreativitas",
+          "value": 85,
+          "sheetRow": 2,
+          "sheetCol": "N"
+        }
+      ]
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "nomor_induk": "2024002",
+      "nama": "Siti Nurhaliza",
+      "jabatan": "Wakil Komandan",
+      "satuan_terminal": "Terminal B",
+      "angkatan": "2024",
+      "kedisiplinan": 92,
+      "kepemimpinan": 88,
+      "kerajinan": 85,
+      "public_speaking": 90,
+      "teamwork": 87,
+      "teknis_kopasti": 82,
+      "pengambilan_keputusan": 85,
+      "kreativitas": 88,
+      "photo_url": "https://ui-avatars.com/api/?name=Siti+Nurhaliza&size=400&background=2d5a3d&color=fff",
+      "average_score": 87,
+      "criteria_list": [
+        {
+          "key": "kedisiplinan",
+          "label": "Kedisiplinan",
+          "value": 92,
+          "sheetRow": 3,
+          "sheetCol": "G"
+        },
+        {
+          "key": "kepemimpinan",
+          "label": "Kepemimpinan",
+          "value": 88,
+          "sheetRow": 3,
+          "sheetCol": "H"
+        },
+        {
+          "key": "kerajinan",
+          "label": "Kerajinan",
+          "value": 85,
+          "sheetRow": 3,
+          "sheetCol": "I"
+        },
+        {
+          "key": "public_speaking",
+          "label": "Public Speaking",
+          "value": 90,
+          "sheetRow": 3,
+          "sheetCol": "J"
+        },
+        {
+          "key": "teamwork",
+          "label": "Teamwork",
+          "value": 87,
+          "sheetRow": 3,
+          "sheetCol": "K"
+        },
+        {
+          "key": "teknis_kopasti",
+          "label": "Teknis Kopasti",
+          "value": 82,
+          "sheetRow": 3,
+          "sheetCol": "L"
+        },
+        {
+          "key": "pengambilan_keputusan",
+          "label": "Pengambilan Keputusan",
+          "value": 85,
+          "sheetRow": 3,
+          "sheetCol": "M"
+        },
+        {
+          "key": "kreativitas",
+          "label": "Kreativitas",
+          "value": 88,
+          "sheetRow": 3,
+          "sheetCol": "N"
+        }
+      ]
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "nomor_induk": "2023015",
+      "nama": "Ahmad Hidayat",
+      "jabatan": "Anggota",
+      "satuan_terminal": "Terminal A",
+      "angkatan": "2023",
+      "kedisiplinan": 70,
+      "kepemimpinan": 65,
+      "kerajinan": 75,
+      "public_speaking": 68,
+      "teamwork": 72,
+      "teknis_kopasti": 78,
+      "pengambilan_keputusan": 70,
+      "kreativitas": 73,
+      "photo_url": "https://ui-avatars.com/api/?name=Ahmad+Hidayat&size=400&background=2d5a3d&color=fff",
+      "average_score": 71,
+      "criteria_list": [
+        {
+          "key": "kedisiplinan",
+          "label": "Kedisiplinan",
+          "value": 70,
+          "sheetRow": 4,
+          "sheetCol": "G"
+        },
+        {
+          "key": "kepemimpinan",
+          "label": "Kepemimpinan",
+          "value": 65,
+          "sheetRow": 4,
+          "sheetCol": "H"
+        },
+        {
+          "key": "kerajinan",
+          "label": "Kerajinan",
+          "value": 75,
+          "sheetRow": 4,
+          "sheetCol": "I"
+        },
+        {
+          "key": "public_speaking",
+          "label": "Public Speaking",
+          "value": 68,
+          "sheetRow": 4,
+          "sheetCol": "J"
+        },
+        {
+          "key": "teamwork",
+          "label": "Teamwork",
+          "value": 72,
+          "sheetRow": 4,
+          "sheetCol": "K"
+        },
+        {
+          "key": "teknis_kopasti",
+          "label": "Teknis Kopasti",
+          "value": 78,
+          "sheetRow": 4,
+          "sheetCol": "L"
+        },
+        {
+          "key": "pengambilan_keputusan",
+          "label": "Pengambilan Keputusan",
+          "value": 70,
+          "sheetRow": 4,
+          "sheetCol": "M"
+        },
+        {
+          "key": "kreativitas",
+          "label": "Kreativitas",
+          "value": 73,
+          "sheetRow": 4,
+          "sheetCol": "N"
+        }
+      ]
+    }
+  ],
+  "api_endpoints": {
+    "all_members": "YOUR_APPS_SCRIPT_URL",
+    "single_member": "YOUR_APPS_SCRIPT_URL?id=550e8400-e29b-41d4-a716-446655440001",
+    "search_by_name": "YOUR_APPS_SCRIPT_URL?q=budi",
+    "filter_by_angkatan": "YOUR_APPS_SCRIPT_URL?angkatan=2024",
+    "filter_by_satuan": "YOUR_APPS_SCRIPT_URL?satuan_terminal=Terminal%20A",
+    "combined_filters": "YOUR_APPS_SCRIPT_URL?q=ahmad&angkatan=2023",
+    "pagination": "YOUR_APPS_SCRIPT_URL?limit=10&offset=0"
+  },
+  "cell_reference_examples": {
+    "kedisiplinan_budi": "Sheet1!G2",
+    "kepemimpinan_siti": "Sheet1!H3",
+    "kreativitas_ahmad": "Sheet1!N4"
+  }
+}

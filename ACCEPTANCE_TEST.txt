@@ -1,0 +1,127 @@
+# ACCEPTANCE TEST CHECKLIST
+
+## Pre-requisites
+□ Spreadsheet sudah diisi dengan minimal 3 data anggota
+□ Apps Script sudah di-deploy dan URL tersedia
+□ Frontend sudah di-update dengan API URL yang benar
+□ Website sudah di-deploy di GitHub Pages
+
+## 1. Homepage Tests
+□ Halaman homepage terbuka tanpa error
+□ Daftar anggota ditampilkan dalam bentuk card
+□ Setiap card menampilkan: foto, nama, nomor induk, jabatan, satuan, angkatan, rata-rata skor
+□ Warna rata-rata skor sesuai: merah (≤40), orange (41-70), hijau (71-100)
+
+## 2. Search & Filter Tests
+□ Input search nama berfungsi (ketik nama → klik Cari)
+□ Input search nomor induk berfungsi
+□ Filter angkatan berfungsi
+□ Filter satuan terminal berfungsi
+□ Kombinasi multiple filter berfungsi
+□ Enter key di input field trigger search
+
+## 3. Member Detail Page Tests
+□ Klik card anggota membuka halaman detail (/member/{id})
+□ URL berubah ke format: #/member/{id}
+□ Kartu TNI style ditampilkan dengan background hijau + border emas
+□ Foto anggota ditampilkan (atau avatar placeholder jika kosong)
+□ Informasi lengkap: nama, nomor induk, jabatan, satuan, angkatan
+□ QR Code muncul di pojanan kanan atas kartu
+
+## 4. QR Code Tests
+□ QR Code ter-generate dengan benar
+□ Scan QR Code (pakai app scanner) membuka URL yang benar
+□ URL dari QR mengarah ke halaman member yang sama
+□ Tombol "Scan QR" di homepage membuka scanner page
+
+## 5. QR Scanner Tests (optional - butuh HTTPS)
+□ Klik "Scan QR" membuka halaman scanner
+□ Video kamera muncul setelah klik "Mulai Scan"
+□ Scanner dapat membaca QR code kartu anggota
+□ Setelah scan berhasil, redirect ke halaman member
+
+## 6. Radar Chart Tests
+□ Radar chart muncul dengan benar
+□ Jumlah sisi chart = jumlah kriteria yang ada nilainya
+□ Chart mengabaikan kriteria dengan nilai kosong/null
+□ Nilai di chart sesuai dengan data spreadsheet
+□ Hover pada titik chart menampilkan tooltip (label + nilai + %)
+□ Chart responsif di mobile dan desktop
+
+## 7. Chart Interaction Tests
+□ Klik pada segmen/area chart membuka modal detail
+□ Klik pada baris tabel kriteria membuka modal detail
+□ Modal menampilkan: nama kriteria, skor, persentase, penilaian, referensi cell
+□ Referensi cell format: Sheet1!{KOLOM}{BARIS} (contoh: Sheet1!J5)
+□ Penilaian otomatis: "Perlu Perbaikan" (≤40), "Cukup Baik" (41-70), "Sangat Baik" (71-100)
+□ Tombol "Lihat di Spreadsheet" di modal berfungsi
+□ Link spreadsheet membuka tab baru dengan cell yang tepat
+□ Tombol "Tutup" menutup modal
+□ Klik di luar modal menutup modal
+
+## 8. Criteria Table Tests
+□ Tabel kriteria menampilkan semua kriteria
+□ Kolom: Kriteria, Skor, Penilaian, Referensi
+□ Nilai N/A untuk kriteria kosong
+□ Warna skor sesuai kategori (merah/orange/hijau)
+□ Hover pada row mengubah background (feedback visual)
+
+## 9. Print Functionality Tests
+□ Tombol "Print Kartu" ada dan terlihat
+□ Klik "Print Kartu" membuka dialog print browser
+□ Preview print menampilkan kartu ukuran A6 (105mm x 148mm)
+□ Elemen no-print (tombol, modal) tidak muncul di print preview
+□ Kartu ter-print dengan layout yang rapi
+
+## 10. Navigation Tests
+□ Tombol "Kembali" di halaman member mengarah ke homepage
+□ Hash navigation berfungsi (#/, #/member/{id}, #/scanner)
+□ Browser back/forward button berfungsi dengan benar
+□ Direct access ke URL #/member/{id} berfungsi
+
+## 11. Responsive Design Tests
+□ Homepage responsif di mobile (320px - 480px)
+□ Homepage responsif di tablet (768px - 1024px)
+□ Homepage responsif di desktop (>1024px)
+□ Member page responsif di semua ukuran screen
+□ Card grid layout berubah: 1 col (mobile), 2 col (tablet), 3 col (desktop)
+□ Font size dan spacing sesuai di mobile
+
+## 12. Data Integration Tests
+□ Update nilai di spreadsheet → refresh browser → nilai berubah
+□ Tambah anggota baru di spreadsheet → muncul di homepage
+□ Hapus anggota di spreadsheet → hilang dari daftar
+□ Edit foto URL → foto berubah di kartu
+□ Nilai kosong di kriteria → muncul "N/A" dan tidak masuk chart
+
+## 13. Edge Cases Tests
+□ Anggota tanpa foto → placeholder avatar muncul
+□ Anggota dengan semua kriteria kosong → chart tidak error, tampil pesan
+□ Search tidak menemukan hasil → tampil pesan "tidak ditemukan"
+□ ID tidak valid di URL → tampil pesan "member tidak ditemukan"
+□ API error → tampil error message yang informatif
+
+## 14. Performance Tests
+□ Homepage load < 3 detik
+□ Member page load < 2 detik
+□ Chart render smooth tanpa lag
+□ Pagination berfungsi jika data >50 anggota
+□ No console errors di browser DevTools
+
+## 15. Cross-browser Tests (minimal)
+□ Chrome/Edge (latest)
+□ Firefox (latest)
+□ Safari (latest) - jika ada akses Mac/iOS
+□ Mobile browser (Chrome/Safari)
+
+## Final Acceptance
+□ SEMUA test di atas PASSED
+□ Aplikasi bisa digunakan tanpa npm install
+□ Aplikasi bisa di-host di GitHub Pages
+□ URL GitHub Pages dapat diakses public
+□ Dokumentasi deployment lengkap dan jelas
+
+---
+Test Date: __________
+Tester: __________
+Status: □ PASSED  □ FAILED (dengan catatan)
